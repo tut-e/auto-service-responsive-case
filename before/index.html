@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Обратите внимание: здесь специально указан десктопный viewport, как на старых сайтах -->
+    <meta name="viewport" content="width=1240" />
+    <title>ProAuto — Автосервис и диагностика в Москве</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Шапка сайта (перегруженная в 1 ряд) -->
+    <header class="header">
+      <div class="container header__inner">
+        <div class="logo"><span class="logo__accent">PRO</span>AUTO</div>
+        <nav class="nav">
+          <a href="#services" class="nav__link">Услуги</a>
+          <a href="#prices" class="nav__link">Прайс-лист</a>
+          <a href="#advantages" class="nav__link">Преимущества</a>
+          <a href="#reviews" class="nav__link">Отзывы</a>
+          <a href="#contacts" class="nav__link">Контакты</a>
+        </nav>
+        <div class="header__contacts">
+          <span class="header__address">ул. Автозаводская, д. 23, стр. 4</span>
+          <a href="tel:+74951234567" class="header__phone"
+            >+7 (495) 123-45-67</a
+          >
+        </div>
+        <a href="#booking" class="btn btn--outline">Заказать звонок</a>
+      </div>
+    </header>
+
+    <!-- Первый экран (Hero + Форма) -->
+    <section class="hero" id="booking">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <span class="badge">Гарантия на все работы 12 месяцев</span>
+          <h1 class="hero__title">
+            Профессиональный ремонт и ТО автомобилей любых марок
+          </h1>
+          <p class="hero__subtitle">
+            Бесплатная компьютерная диагностика по 42 параметрам при записи
+            через сайт. Оригинальные запчасти в наличии на складе.
+          </p>
+          <div class="hero__stats">
+            <div class="stat-item">
+              <strong>12 лет</strong>
+              <span>опыта работы</span>
+            </div>
+            <div class="stat-item">
+              <strong>4 500+</strong>
+              <span>довольных клиентов</span>
+            </div>
+            <div class="stat-item">
+              <strong>45 мин</strong>
+              <span>среднее время ТО</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__form-box">
+          <h3 class="form-box__title">Запишитесь на сервис</h3>
+          <p class="form-box__desc">
+            Перезвоним за 3 минуты и рассчитаем точную стоимость
+          </p>
+          <form class="booking-form">
+            <input
+              type="text"
+              placeholder="Ваше имя"
+              class="form-input"
+              required
+            />
+            <input
+              type="tel"
+              placeholder="+7 (___) ___-__-__"
+              class="form-input"
+              required
+            />
+            <input
+              type="text"
+              placeholder="Марка и модель авто"
+              class="form-input"
+            />
+            <button type="submit" class="btn btn--primary btn--full">
+              Рассчитать стоимость
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Услуги (Жесткая сетка 4 колонки) -->
+    <section class="services" id="services">
+      <div class="container">
+        <h2 class="section-title">Популярные услуги автосервиса</h2>
+        <div class="services__grid">
+          <div class="service-card">
+            <div class="service-card__icon">🔧</div>
+            <h3 class="service-card__title">Плановое ТО</h3>
+            <p class="service-card__text">
+              Замена масла, фильтров, свечей зажигания и технических жидкостей
+              по регламенту.
+            </p>
+            <div class="service-card__price">от 1 500 ₽</div>
+          </div>
+          <div class="service-card">
+            <div class="service-card__icon">💻</div>
+            <h3 class="service-card__title">Диагностика ДВС</h3>
+            <p class="service-card__text">
+              Считывание ошибок, эндоскопия цилиндров, проверка компрессии и
+              топливной системы.
+            </p>
+            <div class="service-card__price">от 1 200 ₽</div>
+          </div>
+          <div class="service-card">
+            <div class="service-card__icon">🛞</div>
+            <h3 class="service-card__title">Ремонт ходовой</h3>
+            <p class="service-card__text">
+              Замена амортизаторов, рычагов, сайлентблоков, ступичных
+              подшипников и сход-развал.
+            </p>
+            <div class="service-card__price">от 1 800 ₽</div>
+          </div>
+          <div class="service-card">
+            <div class="service-card__icon">❄️</div>
+            <h3 class="service-card__title">Автокондиционеры</h3>
+            <p class="service-card__text">
+              Проверка герметичности, антибактериальная чистка и заправка
+              фреоном R134a.
+            </p>
+            <div class="service-card__price">от 2 200 ₽</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Прайс-лист (Широкая таблица) -->
+    <section class="prices" id="prices">
+      <div class="container">
+        <h2 class="section-title">Прайс-лист на основные работы</h2>
+        <table class="price-table">
+          <thead>
+            <tr>
+              <th>Наименование услуги</th>
+              <th>Время выполнения</th>
+              <th>Гарантия</th>
+              <th>Стоимость</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Компьютерная диагностика всех систем автомобиля</td>
+              <td>30–40 минут</td>
+              <td>6 месяцев</td>
+              <td class="price-cell">1 200 ₽</td>
+            </tr>
+            <tr>
+              <td>Замена масла в двигателе и масляного фильтра</td>
+              <td>45 минут</td>
+              <td>12 месяцев</td>
+              <td class="price-cell">1 500 ₽</td>
+            </tr>
+            <tr>
+              <td>Замена передних тормозных колодок и дисков</td>
+              <td>1.5 часа</td>
+              <td>12 месяцев</td>
+              <td class="price-cell">2 800 ₽</td>
+            </tr>
+            <tr>
+              <td>Регулировка углов установки колес (Сход-развал 3D)</td>
+              <td>50 минут</td>
+              <td>6 месяцев</td>
+              <td class="price-cell">2 500 ₽</td>
+            </tr>
+            <tr>
+              <td>Комплексная промывка инжектора и дроссельной заслонки</td>
+              <td>2 часа</td>
+              <td>12 месяцев</td>
+              <td class="price-cell">3 400 ₽</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Преимущества (3 колонки в ряд) -->
+    <section class="advantages" id="advantages">
+      <div class="container">
+        <h2 class="section-title">Почему выбирают ProAuto</h2>
+        <div class="advantages__row">
+          <div class="adv-item">
+            <h3>Прозрачная смета</h3>
+            <p>
+              Согласовываем стоимость до начала работ. Цена не вырастет в
+              процессе ремонта без вашего согласия.
+            </p>
+          </div>
+          <div class="adv-item">
+            <h3>Фото- и видеоотчет</h3>
+            <p>
+              Присылаем в WhatsApp или Telegram фото изношенных деталей и
+              процесса замены в реальном времени.
+            </p>
+          </div>
+          <div class="adv-item">
+            <h3>Уютная зона ожидания</h3>
+            <p>
+              Свежий кофе, быстрый Wi-Fi и панорамное окно в ремзону — вы можете
+              наблюдать за своим авто.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Футер (4 колонки) -->
+    <footer class="footer" id="contacts">
+      <div class="container footer__grid">
+        <div class="footer__col">
+          <div class="logo logo--white">
+            <span class="logo__accent">PRO</span>AUTO
+          </div>
+          <p class="footer__desc">
+            Современный техцентр полного цикла. Работаем ежедневно с 09:00 до
+            21:00 без выходных.
+          </p>
+        </div>
+        <div class="footer__col">
+          <h4>Навигация</h4>
+          <ul class="footer__list">
+            <li><a href="#services">Услуги</a></li>
+            <li><a href="#prices">Прайс-лист</a></li>
+            <li><a href="#advantages">Преимущества</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Контакты</h4>
+          <p>г. Москва, ул. Автозаводская, 23с4</p>
+          <p>+7 (495) 123-45-67</p>
+          <p>info@proauto-demo.ru</p>
+        </div>
+        <div class="footer__col">
+          <h4>Запись онлайн</h4>
+          <p>Оставьте заявку на сайте и получите скидку 10% на первый визит.</p>
+          <a href="#booking" class="btn btn--primary">Записаться</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
