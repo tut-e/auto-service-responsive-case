@@ -18,6 +18,7 @@ HTML5, CSS3 (Flexbox, Grid, Media Queries), Vanilla JavaScript.
 
 ## Архитектура проекта
 
+```text
 auto-service-responsive-case/
 ├── before/             # Неадаптированная десктоп-версия («ДО»)
 │   ├── index.html
@@ -27,4 +28,4 @@ auto-service-responsive-case/
 │   ├── style.css
 │   └── script.js
 └── README.md           # Описание кейса для тех, кто зайдет на GitHub
-
+```
